@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+tensorflow
+opencv-python
+numpy
+Pillow
+sqlalchemy
+
+scikit-image
+
+networkx
